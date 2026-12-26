@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,START -> NORMAL,START -> NORMAL,PASS,test1-normal.png
+T02,Missing or empty input,START -> FAULT,START -> FAULT,PASS,test2-empty.png
+T03,Constraint violation,START -> FAULT,START -> FAULT,PASS,test3-wrong.png
