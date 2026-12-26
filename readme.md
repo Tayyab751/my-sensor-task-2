@@ -1,7 +1,7 @@
 # Task 2: Simulate Firmware
 Simulated sensor monitor using synthetic data.
 
-Tools: Python, VS Code. AI help: Claude.
+Tools: Python, VS Code. 
 Run: python firmware.py
 
 Logic:
